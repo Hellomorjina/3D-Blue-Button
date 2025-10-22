@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Blue Button System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <!-- SECTION 1: BOOTSTRAP BUTTONS -->
+        <section class="section-buttons">
+            <div class="container py-5">
+                <h1 class="mb-4">3D Button System</h1>
+                <p class="lead mb-4">Hover over buttons to see the 3D blue effect. Click to select and maintain the blue state.</p>
+                
+                <div class="button-group">
+                    <h3 class="mb-3">Button Group (Select One)</h3>
+                    <div class="button-container">
+                        <button type="button" class="btn btn-3d" data-group="group1">Short</button>
+                        <button type="button" class="btn btn-3d" data-group="group1">Medium Button</button>
+                        <button type="button" class="btn btn-3d" data-group="group1">This is a longer button text</button>
+                        <button type="button" class="btn btn-3d" data-group="group1">X</button>
+                    </div>
+                </div>
+
+                <div class="button-group mt-5">
+                    <h3 class="mb-3">Another Button Group</h3>
+                    <div class="button-container">
+                        <button type="button" class="btn btn-3d" data-group="group2">Option A</button>
+                        <button type="button" class="btn btn-3d" data-group="group2">Option B</button>
+                        <button type="button" class="btn btn-3d" data-group="group2">Option C</button>
+                        <button type="button" class="btn btn-3d" data-group="group2">Option D</button>
+                        <button type="button" class="btn btn-3d" data-group="group2">Option E</button>
+                    </div>
+                </div>
+
+                <div class="button-group mt-5">
+                    <h3 class="mb-3">Responsive Button Group</h3>
+                    <div class="button-container">
+                        <button type="button" class="btn btn-3d" data-group="group3">Mobile</button>
+                        <button type="button" class="btn btn-3d" data-group="group3">Tablet</button>
+                        <button type="button" class="btn btn-3d" data-group="group3">Desktop</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: TABS -->
+        <section class="section-tabs">
+            <div class="container py-5">
+                <h2 class="mb-4">3D Tab System</h2>
+                <p class="lead mb-4">Tabs with the same 3D raised effect. Click to select, hover to preview.</p>
+                
+                <div class="tabs-container">
+                    <div class="tabs-header">
+                        <button class="tab-btn" data-tab="tab1">Overview</button>
+                        <button class="tab-btn" data-tab="tab2">Features</button>
+                        <button class="tab-btn" data-tab="tab3">Documentation</button>
+                        <button class="tab-btn" data-tab="tab4">Support</button>
+                    </div>
+                    
+                    <div class="tabs-content">
+                        <div class="tab-panel" id="tab1">
+                            <h3>Overview</h3>
+                            <p>This is the overview tab. It contains general information about the 3D button system and how it works across different components.</p>
+                            <p>The system uses CSS gradients and box-shadows to create a realistic 3D raised effect with darker beveled edges.</p>
+                        </div>
+                        <div class="tab-panel" id="tab2">
+                            <h3>Features</h3>
+                            <p>Key features of this 3D button system:</p>
+                            <ul>
+                                <li>Responsive design that works on all screen sizes</li>
+                                <li>Smooth transitions between states</li>
+                                <li>Light grey default state with blue hover/active states</li>
+                                <li>Maintains 3D effect regardless of button size</li>
+                                <li>Pure CSS and vanilla JavaScript - no dependencies</li>
+                            </ul>
+                        </div>
+                        <div class="tab-panel" id="tab3">
+                            <h3>Documentation</h3>
+                            <p>The system is built with:</p>
+                            <ul>
+                                <li><strong>CSS Gradients:</strong> Create the 3D raised appearance</li>
+                                <li><strong>Box Shadows:</strong> Add depth and darker edges</li>
+                                <li><strong>Transitions:</strong> Smooth color and shadow changes</li>
+                                <li><strong>Vanilla JavaScript:</strong> Handle click and hover states</li>
+                            </ul>
+                        </div>
+                        <div class="tab-panel" id="tab4">
+                            <h3>Support</h3>
+                            <p>This system is fully responsive and works in all modern browsers including:</p>
+                            <ul>
+                                <li>Chrome/Edge (latest)</li>
+                                <li>Firefox (latest)</li>
+                                <li>Safari (latest)</li>
+                                <li>Mobile browsers (iOS Safari, Chrome Mobile)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
